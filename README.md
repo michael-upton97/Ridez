@@ -207,13 +207,6 @@ The application initializes with 12 sample cars (4 of each type):
 
 ## Key Features
 
-### Reservation Buffer
-The system automatically enforces a 2-hour buffer before and after each reservation. When checking availability:
-- Requested time: 10:00 AM - 6:00 PM
-- Effective blocked time: 8:00 AM - 8:00 PM (includes 2-hour buffer on each end)
-
-This prevents back-to-back bookings without adequate turnaround time.
-
 ### Thread Safety
 All operations against the inventory use synchronized blocks to ensure thread-safe concurrent access.
 
