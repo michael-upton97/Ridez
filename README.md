@@ -218,9 +218,7 @@ Reservations are tracked in a TreeMap keyed by LocalDate for efficient range que
 ## Testing
 
 Unit tests are included for:
-- **CarTests**: Model validation
 - **CarServiceTests**: Business logic and reservation logic
-- **CarControllerTests**: HTTP endpoint integration
 
 Run all tests with:
 ```bash
@@ -228,23 +226,3 @@ Run all tests with:
 ```
 
 ---
-
-## Limitations & Future Enhancements
-
-### Current Limitations
-- Data is not persisted (in-memory only)
-- No user authentication/authorization
-- No payment processing
-- No email notifications
-- No UI/dashboard
-
-### Potential Enhancements
-- Integrate a relational database (PostgreSQL/MySQL)
-- Add Spring Security for authentication
-- Payment gateway integration
-- Email/SMS notifications
-- REST API documentation (Swagger/OpenAPI)
-- Frontend React/Angular application
-- Customer management endpoints
-- Vehicle maintenance scheduling
-- Rate management and pricing tiers
